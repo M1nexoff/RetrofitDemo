@@ -40,25 +40,6 @@ Or use my shared Postman link:
 
 ---
 
-## 📂 Project Structure
-
-data/
-└── remote/ # Retrofit & API models
-├── api/ApiService.kt
-├── model/
-└── RetrofitProvider.kt
-
-domain/
-├── model/ # Contact domain model
-├── mapper/ # Mapping from API -> Domain
-└── impl/ContactRepositoryImpl.kt
-
-ui/
-└── main/ # MVI UI (ViewModel + Screen)
-
-
----
-
 ## 📜 API Service Example
 
 [`ApiService.kt`](app/src/main/java/uz/m1nex/retrofitdemo/data/remote/api/ApiService.kt)
