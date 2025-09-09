@@ -1,0 +1,97 @@
+{
+	"info": {
+		"_postman_id": "41baf79d-d54a-4860-9e89-611a4b1e1b49",
+		"name": "New Collection",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "32691556"
+	},
+	"item": [
+		{
+			"name": "GetContacts",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://ca4e6faef06c7a42d170.free.beeceptor.com/api/contact/",
+					"protocol": "https",
+					"host": [
+						"ca4e6faef06c7a42d170",
+						"free",
+						"beeceptor",
+						"com"
+					],
+					"path": [
+						"api",
+						"contact",
+						""
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "AddContact",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"name\":\"Muhammad\",\r\n    \"surname\":\"Ali\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://ca4e6faef06c7a42d170.free.beeceptor.com/api/contact/",
+					"protocol": "https",
+					"host": [
+						"ca4e6faef06c7a42d170",
+						"free",
+						"beeceptor",
+						"com"
+					],
+					"path": [
+						"api",
+						"contact",
+						""
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "UpdateContact",
+			"request": {
+				"method": "PUT",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"name\":\"James\",\r\n    \"surname\":\"Smith\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://ca4e6faef06c7a42d170.free.beeceptor.com/api/contact/8b8959a50b9ccd861d60",
+					"protocol": "https",
+					"host": [
+						"ca4e6faef06c7a42d170",
+						"free",
+						"beeceptor",
+						"com"
+					],
+					"path": [
+						"api",
+						"contact",
+						"8b8959a50b9ccd861d60"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
